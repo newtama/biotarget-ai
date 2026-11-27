@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "biotarget.manifest/1.0",
+  "generatedAt": "2026-11-27T04:08:18.355Z",
+  "project": {
+    "id": "3843bc66-8573-4179-8e61-acc93dde673b",
+    "name": "COX-2 natural compound exploration",
+    "organism": "Homo sapiens"
+  },
+  "runs": [
+    {
+      "id": "3f6470f1-3ddf-4f11-915a-81587e8d6625",
+      "type": "literature",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "source": "Europe PMC",
+        "queryTemplate": "\"GENE\" AND (docking OR inhibitor OR \"drug target\" OR structure)"
+      },
+      "toolVersions": {
+        "europepmc": "REST"
+      },
+      "startedAt": "2026-11-27T04:01:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "a0e3f107-7b1d-47e2-8064-2fea58f2bc56",
+      "type": "network",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "species": 9606,
+        "networkType": "functional",
+        "requiredScore": 400
+      },
+      "toolVersions": {
+        "string": "12.5"
+      },
+      "startedAt": "2026-11-27T03:59:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "a8fe2fa2-b5de-49fe-b7bc-60319927373b",
+      "type": "report",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "format": "html",
+        "includeManifest": true
+      },
+      "toolVersions": {
+        "manifest": "biotarget.manifest/1.0"
+      },
+      "startedAt": "2026-11-27T04:07:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "afdf5cc2-adb5-4547-b568-1574242e68a1",
+      "type": "mapping",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "taxid": 9606,
+        "source": "MyGene.info",
+        "namespace": "symbol"
+      },
+      "toolVersions": {
+        "node": "v24.16.0",
+        "mygene": "live"
+      },
+      "startedAt": "2026-11-27T03:58:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "b700a738-10fc-4989-a5ec-8a6777172319",
+      "type": "ranking",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "scoring": {
+          "name": "Transparent evidence rubric v1",
+          "version": "rubric-1.0.0",
+          "weights": {
+            "network": 0.2,
+            "pathway": 0.25,
+            "expression": 0.35,
+            "literature": 0.2
+          },
+          "description": "Weighted evidence composite. Weights renormalise over available components and are never a probability of target validity."
+        },
+        "componentsAvailable": [
+          "pathway",
+          "network",
+          "literature"
+        ]
+      },
+      "toolVersions": {
+        "rubric": "rubric-1.0.0"
+      },
+      "startedAt": "2026-11-27T04:03:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "cea4c030-5ae6-41a3-80d4-a7341d9a5e58",
+      "type": "pathway",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "method": "over-representation",
+        "species": 9606,
+        "pageSize": 30
+      },
+      "toolVersions": {
+        "reactome": "current release",
+        "analysisToken": "MjAyNjExMjcwNDAwMzdfMTY4NDI%3D"
+      },
+      "startedAt": "2026-11-27T04:00:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    },
+    {
+      "id": "dd815189-4227-42b9-8c65-47b05c67acd2",
+      "type": "docking",
+      "status": "succeeded",
+      "inputHash": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+      "config": {
+        "box": {
+          "size": {
+            "x": 22.798,
+            "y": 24.188,
+            "z": 23.896
+          },
+          "center": {
+            "x": 23.287,
+            "y": 0.439,
+            "z": 34.435
+          },
+          "source": {
+            "type": "co_crystal_ligand",
+            "chain": "A",
+            "residue": "RCX",
+            "atom_count": 22
+          }
+        },
+        "engine": "AutoDock Vina",
+        "parameters": {
+          "cpu": 4,
+          "seed": 42,
+          "num_modes": 9,
+          "energy_range": 4,
+          "exhaustiveness": 4
+        },
+        "engineVersion": "1.2.7"
+      },
+      "toolVersions": {
+        "vina": "1.2.7",
+        "meeko": "0.8.0",
+        "rdkit": "2026.9.2"
+      },
+      "startedAt": "2026-11-27T04:04:18.355Z",
+      "finishedAt": "2026-11-27T04:02:18.355Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "6af25011-0ccd-4ec3-a471-9edcc9cbf170",
+      "filename": "cox2-inflammation-panel.txt",
+      "sha256": "490e41ddb9f9222a9f1de86f4ea330b636d4aa14638193888582f9355e8e9758",
+      "bytes": 131,
+      "sourceUri": "Curated inflammation and prostaglandin pathway panel; see Methods"
+    },
+    {
+      "id": "9a72c095-2cbd-4aa6-a15d-816555397c4c",
+      "filename": "5kir.pdb",
+      "sha256": "b192ef65706cb8cd2cd03d72102be90af14058949dd5ea2337defd0cfa554e39",
+      "bytes": 2293515,
+      "sourceUri": "https://www.rcsb.org/structure/5KIR"
+    }
+  ],
+  "providerVersions": {
+    "europepmc": "Europe PMC REST",
+    "mygene": "MyGene.info",
+    "pubchem": "PubChem PUG REST",
+    "rcsb": "RCSB PDB Data API",
+    "reactome": "Reactome Analysis Service",
+    "string": "12.5",
+    "vina": "1.2.7"
+  },
+  "scoring": {
+    "version": "rubric-1.0.0",
+    "name": "Transparent evidence rubric v1",
+    "description": "Weighted evidence composite. Weights renormalise over available components and are never a probability of target validity.",
+    "weights": {
+      "expression": 0.35,
+      "pathway": 0.25,
+      "network": 0.2,
+      "literature": 0.2
+    }
+  },
+  "environment": {
+    "app": "biotarget-ai/1.0.0",
+    "node": "v24.16.0",
+    "platform": "win32"
+  }
+}

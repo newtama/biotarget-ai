@@ -1,0 +1,4614 @@
+{
+  "schemaVersion": "biotarget.demo/1.0",
+  "generatedAt": "2026-11-27T04:08:18.355Z",
+  "input": {
+    "filename": "cox2-inflammation-panel.txt",
+    "sha256": "a068645c78ffbad2c81d52bea0880b62e73c70ed76eb1f3978ee8894a3880752",
+    "genes": [
+      "PTGS2",
+      "PTGS1",
+      "PLA2G4A",
+      "PTGES",
+      "HPGD",
+      "TNF",
+      "IL6",
+      "IL1B",
+      "CXCL8",
+      "CCL2",
+      "NFKB1",
+      "RELA",
+      "STAT3",
+      "JUN",
+      "FOS",
+      "MAPK1",
+      "MAPK3",
+      "MAPK14",
+      "AKT1",
+      "PIK3CA",
+      "SRC",
+      "EGFR",
+      "NOS2",
+      "VEGFA"
+    ],
+    "datasetType": "gene_list",
+    "description": "Curated inflammation and prostaglandin-pathway panel centred on PTGS2. This is a gene list, not a differential-expression result; no statistical significance is inferred."
+  },
+  "providers": {
+    "mygene": "MyGene.info",
+    "string": "12.5",
+    "reactome": "Reactome Analysis Service",
+    "rcsb": "RCSB PDB Data API",
+    "pubchem": "PubChem PUG REST",
+    "europepmc": "Europe PMC REST",
+    "vina": "1.2.7"
+  },
+  "mappings": [
+    {
+      "input": "PTGS2",
+      "symbol": "PTGS2",
+      "entrezId": "5743",
+      "ensemblId": "ENSG00000073756",
+      "uniprotId": "P35354",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "PTGS1",
+      "symbol": "PTGS1",
+      "entrezId": "5742",
+      "ensemblId": "ENSG00000095303",
+      "uniprotId": "P23219",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "PLA2G4A",
+      "symbol": "PLA2G4A",
+      "entrezId": "5321",
+      "ensemblId": "ENSG00000116711",
+      "uniprotId": "P47712",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "PTGES",
+      "symbol": "PTGES",
+      "entrezId": "9536",
+      "ensemblId": "ENSG00000148344",
+      "uniprotId": "O14684",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "HPGD",
+      "symbol": "HPGD",
+      "entrezId": "3248",
+      "ensemblId": "ENSG00000164120",
+      "uniprotId": "P15428",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "TNF",
+      "symbol": "TNF",
+      "entrezId": "7124",
+      "ensemblId": "ENSG00000228849",
+      "uniprotId": "P01375",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "IL6",
+      "symbol": "IL6",
+      "entrezId": "3569",
+      "ensemblId": "ENSG00000136244",
+      "uniprotId": "P05231",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "IL1B",
+      "symbol": "IL1B",
+      "entrezId": "3553",
+      "ensemblId": "ENSG00000125538",
+      "uniprotId": "P01584",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "CXCL8",
+      "symbol": "CXCL8",
+      "entrezId": "3576",
+      "ensemblId": "ENSG00000169429",
+      "uniprotId": "P10145",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "CCL2",
+      "symbol": "CCL2",
+      "entrezId": "6347",
+      "ensemblId": "ENSG00000108691",
+      "uniprotId": "P13500",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "NFKB1",
+      "symbol": "NFKB1",
+      "entrezId": "4790",
+      "ensemblId": "ENSG00000109320",
+      "uniprotId": "P19838",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "RELA",
+      "symbol": "RELA",
+      "entrezId": "5970",
+      "ensemblId": "ENSG00000173039",
+      "uniprotId": "Q04206",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "STAT3",
+      "symbol": "STAT3",
+      "entrezId": "6774",
+      "ensemblId": "ENSG00000168610",
+      "uniprotId": "P40763",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "JUN",
+      "symbol": "JUN",
+      "entrezId": "3725",
+      "ensemblId": "ENSG00000177606",
+      "uniprotId": "P05412",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "FOS",
+      "symbol": "FOS",
+      "entrezId": "2353",
+      "ensemblId": "ENSG00000170345",
+      "uniprotId": "P01100",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "MAPK1",
+      "symbol": "MAPK1",
+      "entrezId": "5594",
+      "ensemblId": "ENSG00000100030",
+      "uniprotId": "P28482",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "MAPK3",
+      "symbol": "MAPK3",
+      "entrezId": "5595",
+      "ensemblId": "ENSG00000102882",
+      "uniprotId": "P27361",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "MAPK14",
+      "symbol": "MAPK14",
+      "entrezId": "1432",
+      "ensemblId": "ENSG00000112062",
+      "uniprotId": "Q16539",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "AKT1",
+      "symbol": "AKT1",
+      "entrezId": "207",
+      "ensemblId": "ENSG00000142208",
+      "uniprotId": "P31749",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "PIK3CA",
+      "symbol": "PIK3CA",
+      "entrezId": "5290",
+      "ensemblId": "ENSG00000121879",
+      "uniprotId": "P42336",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "SRC",
+      "symbol": "SRC",
+      "entrezId": "6714",
+      "ensemblId": "ENSG00000197122",
+      "uniprotId": "P12931",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "EGFR",
+      "symbol": "EGFR",
+      "entrezId": "1956",
+      "ensemblId": "ENSG00000146648",
+      "uniprotId": "P00533",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "NOS2",
+      "symbol": "NOS2",
+      "entrezId": "4843",
+      "ensemblId": "ENSG00000007171",
+      "uniprotId": "P35228",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    },
+    {
+      "input": "VEGFA",
+      "symbol": "VEGFA",
+      "entrezId": "7422",
+      "ensemblId": "ENSG00000112715",
+      "uniprotId": "P15692",
+      "status": "accepted",
+      "source": "MyGene.info",
+      "alternatives": []
+    }
+  ],
+  "network": {
+    "version": "12.5",
+    "requiredScore": 400,
+    "nodes": [
+      {
+        "id": "MAPK1",
+        "name": "MAPK1",
+        "isInput": true
+      },
+      {
+        "id": "CCL2",
+        "name": "CCL2",
+        "isInput": true
+      },
+      {
+        "id": "PTGS2",
+        "name": "PTGS2",
+        "isInput": true
+      },
+      {
+        "id": "CXCL8",
+        "name": "CXCL8",
+        "isInput": true
+      },
+      {
+        "id": "IL1B",
+        "name": "IL1B",
+        "isInput": true
+      },
+      {
+        "id": "NFKB1",
+        "name": "NFKB1",
+        "isInput": true
+      },
+      {
+        "id": "TNF",
+        "name": "TNF",
+        "isInput": true
+      },
+      {
+        "id": "EGFR",
+        "name": "EGFR",
+        "isInput": true
+      },
+      {
+        "id": "PIK3CA",
+        "name": "PIK3CA",
+        "isInput": true
+      },
+      {
+        "id": "IL6",
+        "name": "IL6",
+        "isInput": true
+      },
+      {
+        "id": "SRC",
+        "name": "SRC",
+        "isInput": true
+      },
+      {
+        "id": "RELA",
+        "name": "RELA",
+        "isInput": true
+      },
+      {
+        "id": "AKT1",
+        "name": "AKT1",
+        "isInput": true
+      },
+      {
+        "id": "PLA2G4A",
+        "name": "PLA2G4A",
+        "isInput": true
+      },
+      {
+        "id": "FOS",
+        "name": "FOS",
+        "isInput": true
+      },
+      {
+        "id": "STAT3",
+        "name": "STAT3",
+        "isInput": true
+      },
+      {
+        "id": "MAPK14",
+        "name": "MAPK14",
+        "isInput": true
+      },
+      {
+        "id": "MAPK3",
+        "name": "MAPK3",
+        "isInput": true
+      },
+      {
+        "id": "JUN",
+        "name": "JUN",
+        "isInput": true
+      },
+      {
+        "id": "PTGES",
+        "name": "PTGES",
+        "isInput": true
+      },
+      {
+        "id": "COL18A1",
+        "name": "COL18A1",
+        "isInput": false
+      },
+      {
+        "id": "PTGS1",
+        "name": "PTGS1",
+        "isInput": true
+      },
+      {
+        "id": "NOS2",
+        "name": "NOS2",
+        "isInput": true
+      },
+      {
+        "id": "HPGD",
+        "name": "HPGD",
+        "isInput": true
+      },
+      {
+        "id": "VEGFA",
+        "name": "VEGFA",
+        "isInput": true
+      }
+    ],
+    "edges": [
+      {
+        "source": "MAPK1",
+        "target": "CCL2",
+        "score": 0.4,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.4
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "PTGS2",
+        "score": 0.532,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.101,
+          "experimental": 0.046,
+          "database": 0,
+          "textmining": 0.499
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "CXCL8",
+        "score": 0.612,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.055,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.607
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "IL1B",
+        "score": 0.685,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.053,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.682
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "NFKB1",
+        "score": 0.701,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.095,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.684
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "TNF",
+        "score": 0.746,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.746
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "EGFR",
+        "score": 0.796,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.063,
+          "experimental": 0.676,
+          "database": 0,
+          "textmining": 0.384
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "PIK3CA",
+        "score": 0.815,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.094,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.805
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "IL6",
+        "score": 0.827,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.724
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "SRC",
+        "score": 0.853,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.123,
+          "experimental": 0.457,
+          "database": 0.5,
+          "textmining": 0.456
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "RELA",
+        "score": 0.906,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.07,
+          "experimental": 0.794,
+          "database": 0,
+          "textmining": 0.553
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "AKT1",
+        "score": 0.971,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.129,
+          "experimental": 0.541,
+          "database": 0.9,
+          "textmining": 0.375
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "PLA2G4A",
+        "score": 0.983,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.802,
+          "database": 0.9,
+          "textmining": 0.244
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "FOS",
+        "score": 0.993,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.789,
+          "database": 0.9,
+          "textmining": 0.722
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "STAT3",
+        "score": 0.994,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.076,
+          "experimental": 0.977,
+          "database": 0,
+          "textmining": 0.774
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "MAPK14",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.067,
+          "coexpression": 0.33,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.161
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "MAPK3",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.049,
+          "coexpression": 0.941,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.469
+        }
+      },
+      {
+        "source": "MAPK1",
+        "target": "JUN",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.996,
+          "database": 0.9,
+          "textmining": 0.785
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "PTGES",
+        "score": 0.416,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.063,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.403
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "COL18A1",
+        "score": 0.421,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.4
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "PTGS1",
+        "score": 0.442,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.121,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.392
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "MAPK14",
+        "score": 0.507,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.507
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "EGFR",
+        "score": 0.587,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.073,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.573
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "NOS2",
+        "score": 0.641,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.641
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "MAPK3",
+        "score": 0.652,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.652
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "PIK3CA",
+        "score": 0.677,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.677
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "AKT1",
+        "score": 0.722,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.722
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "SRC",
+        "score": 0.748,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.06,
+          "experimental": 0.456,
+          "database": 0,
+          "textmining": 0.547
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "PTGS2",
+        "score": 0.787,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.162,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.757
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "FOS",
+        "score": 0.853,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.092,
+          "experimental": 0.654,
+          "database": 0,
+          "textmining": 0.57
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "STAT3",
+        "score": 0.901,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.09,
+          "experimental": 0.226,
+          "database": 0.5,
+          "textmining": 0.753
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "IL1B",
+        "score": 0.974,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.248,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.948
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "TNF",
+        "score": 0.978,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.276,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.954
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "IL6",
+        "score": 0.985,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.463,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.958
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "JUN",
+        "score": 0.988,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.077,
+          "experimental": 0.662,
+          "database": 0.9,
+          "textmining": 0.682
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "RELA",
+        "score": 0.991,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.122,
+          "experimental": 0.806,
+          "database": 0.9,
+          "textmining": 0.571
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "NFKB1",
+        "score": 0.994,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.121,
+          "experimental": 0.708,
+          "database": 0.9,
+          "textmining": 0.828
+        }
+      },
+      {
+        "source": "CCL2",
+        "target": "CXCL8",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.62,
+          "experimental": 0.999,
+          "database": 0.4,
+          "textmining": 0.946
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "PTGS1",
+        "score": 0.436,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.095,
+          "experimental": 0.069,
+          "database": 0,
+          "textmining": 0.385
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "PTGES",
+        "score": 0.497,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.07,
+          "experimental": 0.23,
+          "database": 0,
+          "textmining": 0.355
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "SRC",
+        "score": 0.649,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.087,
+          "experimental": 0.063,
+          "database": 0,
+          "textmining": 0.623
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "EGFR",
+        "score": 0.754,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.071,
+          "experimental": 0.273,
+          "database": 0,
+          "textmining": 0.666
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "MAPK14",
+        "score": 0.784,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.129,
+          "experimental": 0.066,
+          "database": 0,
+          "textmining": 0.756
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "MAPK3",
+        "score": 0.816,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.809
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "PIK3CA",
+        "score": 0.816,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.206,
+          "database": 0,
+          "textmining": 0.77
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "FOS",
+        "score": 0.871,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.051,
+          "experimental": 0.263,
+          "database": 0.5,
+          "textmining": 0.675
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "NOS2",
+        "score": 0.881,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.63,
+          "database": 0,
+          "textmining": 0.692
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "PTGS2",
+        "score": 0.961,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.116,
+          "experimental": 0.797,
+          "database": 0,
+          "textmining": 0.803
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "JUN",
+        "score": 0.971,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.07,
+          "experimental": 0.596,
+          "database": 0.5,
+          "textmining": 0.865
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "AKT1",
+        "score": 0.99,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0.299,
+          "database": 0.9,
+          "textmining": 0.873
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "STAT3",
+        "score": 0.997,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.204,
+          "experimental": 0.849,
+          "database": 0.9,
+          "textmining": 0.78
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "CXCL8",
+        "score": 0.997,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.128,
+          "experimental": 0.8,
+          "database": 0.9,
+          "textmining": 0.88
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "IL1B",
+        "score": 0.998,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.177,
+          "experimental": 0.66,
+          "database": 0.9,
+          "textmining": 0.963
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "IL6",
+        "score": 0.998,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.156,
+          "experimental": 0.805,
+          "database": 0.9,
+          "textmining": 0.944
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "RELA",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.212,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.867
+        }
+      },
+      {
+        "source": "NFKB1",
+        "target": "TNF",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.174,
+          "experimental": 0.807,
+          "database": 0.9,
+          "textmining": 0.97
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "NOS2",
+        "score": 0.418,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.062,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.405
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "CXCL8",
+        "score": 0.496,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.496
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "RELA",
+        "score": 0.592,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.109,
+          "database": 0,
+          "textmining": 0.545
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "PTGS2",
+        "score": 0.597,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.055,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.592
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "PIK3CA",
+        "score": 0.61,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.094,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.588
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "SRC",
+        "score": 0.647,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0,
+          "database": 0.5,
+          "textmining": 0.295
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "IL6",
+        "score": 0.757,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.757
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "IL1B",
+        "score": 0.779,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.047,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.778
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "STAT3",
+        "score": 0.875,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.13,
+          "experimental": 0.659,
+          "database": 0,
+          "textmining": 0.615
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "EGFR",
+        "score": 0.933,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.058,
+          "experimental": 0.912,
+          "database": 0,
+          "textmining": 0.26
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "PLA2G4A",
+        "score": 0.941,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.684,
+          "database": 0.75,
+          "textmining": 0.315
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "TNF",
+        "score": 0.947,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.681,
+          "database": 0,
+          "textmining": 0.842
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "FOS",
+        "score": 0.955,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.577
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "JUN",
+        "score": 0.99,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.473,
+          "database": 0.9,
+          "textmining": 0.83
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "MAPK3",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.068,
+          "coexpression": 0.192,
+          "experimental": 0.989,
+          "database": 0.9,
+          "textmining": 0.12
+        }
+      },
+      {
+        "source": "MAPK14",
+        "target": "AKT1",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.119,
+          "coexpression": 0.165,
+          "experimental": 0.983,
+          "database": 0.9,
+          "textmining": 0.334
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "NOS2",
+        "score": 0.607,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.047,
+          "experimental": 0.311,
+          "database": 0,
+          "textmining": 0.45
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "CXCL8",
+        "score": 0.655,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.655
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "RELA",
+        "score": 0.804,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.609,
+          "database": 0,
+          "textmining": 0.503
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "PTGS2",
+        "score": 0.822,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.071,
+          "experimental": 0.459,
+          "database": 0,
+          "textmining": 0.675
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "IL1B",
+        "score": 0.851,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.047,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.851
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "TNF",
+        "score": 0.87,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.87
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "EGFR",
+        "score": 0.877,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.048,
+          "experimental": 0.582,
+          "database": 0,
+          "textmining": 0.718
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "PIK3CA",
+        "score": 0.883,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.066,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.88
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "IL6",
+        "score": 0.899,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.84
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "AKT1",
+        "score": 0.958,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.195,
+          "experimental": 0.15,
+          "database": 0.9,
+          "textmining": 0.465
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "STAT3",
+        "score": 0.96,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.736,
+          "database": 0,
+          "textmining": 0.853
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "SRC",
+        "score": 0.962,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.1,
+          "experimental": 0.786,
+          "database": 0.5,
+          "textmining": 0.654
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "PLA2G4A",
+        "score": 0.979,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.683,
+          "database": 0.9,
+          "textmining": 0.4
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "FOS",
+        "score": 0.993,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.787,
+          "database": 0.9,
+          "textmining": 0.73
+        }
+      },
+      {
+        "source": "MAPK3",
+        "target": "JUN",
+        "score": 0.995,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.787,
+          "database": 0.9,
+          "textmining": 0.791
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "PLA2G4A",
+        "score": 0.532,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.515
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "SRC",
+        "score": 0.649,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.649
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "EGFR",
+        "score": 0.654,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.654
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "PTGS1",
+        "score": 0.728,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.138,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.698
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "FOS",
+        "score": 0.742,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.094,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.727
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "PIK3CA",
+        "score": 0.768,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.768
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "PTGES",
+        "score": 0.77,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.762
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "AKT1",
+        "score": 0.865,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.865
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "NOS2",
+        "score": 0.869,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.062,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.867
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "PTGS2",
+        "score": 0.977,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.69,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.93
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "STAT3",
+        "score": 0.98,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.073,
+          "experimental": 0.626,
+          "database": 0.5,
+          "textmining": 0.903
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "JUN",
+        "score": 0.988,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.122,
+          "experimental": 0.273,
+          "database": 0.9,
+          "textmining": 0.845
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "RELA",
+        "score": 0.993,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.115,
+          "experimental": 0.664,
+          "database": 0.9,
+          "textmining": 0.811
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "CXCL8",
+        "score": 0.994,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.739,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.967
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "IL6",
+        "score": 0.997,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.51,
+          "experimental": 0.524,
+          "database": 0.4,
+          "textmining": 0.983
+        }
+      },
+      {
+        "source": "IL1B",
+        "target": "TNF",
+        "score": 0.997,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.586,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.989
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "PTGS1",
+        "score": 0.424,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.403
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "NOS2",
+        "score": 0.435,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.435
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "FOS",
+        "score": 0.677,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.107,
+          "database": 0,
+          "textmining": 0.654
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "CXCL8",
+        "score": 0.719,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.719
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "PTGS2",
+        "score": 0.725,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.715
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "RELA",
+        "score": 0.765,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0.456,
+          "database": 0,
+          "textmining": 0.57
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "JUN",
+        "score": 0.77,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.77
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "IL6",
+        "score": 0.857,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.857
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "TNF",
+        "score": 0.904,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.3,
+          "database": 0,
+          "textmining": 0.869
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "STAT3",
+        "score": 0.957,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.081,
+          "experimental": 0,
+          "database": 0.5,
+          "textmining": 0.915
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "SRC",
+        "score": 0.992,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.122,
+          "database": 0.9,
+          "textmining": 0.92
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "EGFR",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.057,
+          "experimental": 0.997,
+          "database": 0.9,
+          "textmining": 0.93
+        }
+      },
+      {
+        "source": "PIK3CA",
+        "target": "AKT1",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.984,
+          "database": 0.65,
+          "textmining": 0.982
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "PLA2G4A",
+        "score": 0.421,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.19,
+          "database": 0,
+          "textmining": 0.29
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "NOS2",
+        "score": 0.749,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.5,
+          "textmining": 0.519
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "CXCL8",
+        "score": 0.903,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.063,
+          "experimental": 0.27,
+          "database": 0.5,
+          "textmining": 0.751
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "PTGS2",
+        "score": 0.949,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.27,
+          "database": 0.75,
+          "textmining": 0.735
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "TNF",
+        "score": 0.952,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0.069,
+          "database": 0.5,
+          "textmining": 0.903
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "AKT1",
+        "score": 0.972,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.142,
+          "experimental": 0.273,
+          "database": 0.5,
+          "textmining": 0.921
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "JUN",
+        "score": 0.979,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.146,
+          "experimental": 0.803,
+          "database": 0.5,
+          "textmining": 0.785
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "FOS",
+        "score": 0.987,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.144,
+          "experimental": 0.884,
+          "database": 0.5,
+          "textmining": 0.776
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "IL6",
+        "score": 0.995,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0.784,
+          "database": 0.5,
+          "textmining": 0.956
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "EGFR",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.061,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.827
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "SRC",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.798
+        }
+      },
+      {
+        "source": "STAT3",
+        "target": "RELA",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.199,
+          "experimental": 0.993,
+          "database": 0.9,
+          "textmining": 0.676
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "COL18A1",
+        "score": 0.446,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.11,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.404
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "PTGS1",
+        "score": 0.473,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.473
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "RELA",
+        "score": 0.629,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.063,
+          "experimental": 0.226,
+          "database": 0,
+          "textmining": 0.53
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "CXCL8",
+        "score": 0.661,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.059,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.655
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "PTGS2",
+        "score": 0.691,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.691
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "IL6",
+        "score": 0.728,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.728
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "TNF",
+        "score": 0.793,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.298,
+          "database": 0,
+          "textmining": 0.718
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "JUN",
+        "score": 0.827,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.366,
+          "database": 0,
+          "textmining": 0.73
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "FOS",
+        "score": 0.959,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.829,
+          "database": 0.4,
+          "textmining": 0.636
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "AKT1",
+        "score": 0.988,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.059,
+          "experimental": 0.944,
+          "database": 0,
+          "textmining": 0.803
+        }
+      },
+      {
+        "source": "EGFR",
+        "target": "SRC",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.794
+        }
+      },
+      {
+        "source": "HPGD",
+        "target": "PLA2G4A",
+        "score": 0.435,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.065,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.421
+        }
+      },
+      {
+        "source": "HPGD",
+        "target": "PTGS1",
+        "score": 0.556,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.065,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.545
+        }
+      },
+      {
+        "source": "HPGD",
+        "target": "PTGS2",
+        "score": 0.651,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.651
+        }
+      },
+      {
+        "source": "HPGD",
+        "target": "PTGES",
+        "score": 0.971,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.079,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.715
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "NOS2",
+        "score": 0.479,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.267,
+          "database": 0,
+          "textmining": 0.319
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "PLA2G4A",
+        "score": 0.577,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.473,
+          "database": 0,
+          "textmining": 0.231
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "TNF",
+        "score": 0.73,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.721
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "AKT1",
+        "score": 0.732,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.065,
+          "experimental": 0.072,
+          "database": 0,
+          "textmining": 0.716
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "CXCL8",
+        "score": 0.834,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.133,
+          "experimental": 0.589,
+          "database": 0,
+          "textmining": 0.574
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "PTGS2",
+        "score": 0.864,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.2,
+          "experimental": 0.523,
+          "database": 0,
+          "textmining": 0.674
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "IL6",
+        "score": 0.914,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.098,
+          "experimental": 0.679,
+          "database": 0,
+          "textmining": 0.728
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "RELA",
+        "score": 0.955,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.058,
+          "experimental": 0.798,
+          "database": 0.5,
+          "textmining": 0.584
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "SRC",
+        "score": 0.976,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.053,
+          "experimental": 0.072,
+          "database": 0.9,
+          "textmining": 0.763
+        }
+      },
+      {
+        "source": "FOS",
+        "target": "JUN",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.998,
+          "experimental": 0.999,
+          "database": 0.9,
+          "textmining": 0.981
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "PTGES",
+        "score": 0.411,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.39
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "PTGS1",
+        "score": 0.423,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.078,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.4
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "COL18A1",
+        "score": 0.435,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.435
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "NOS2",
+        "score": 0.498,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.498
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "AKT1",
+        "score": 0.72,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.72
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "SRC",
+        "score": 0.776,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.5,
+          "textmining": 0.571
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "PTGS2",
+        "score": 0.948,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.694,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.838
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "JUN",
+        "score": 0.989,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.193,
+          "experimental": 0.606,
+          "database": 0.9,
+          "textmining": 0.701
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "IL6",
+        "score": 0.989,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.408,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.972
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "TNF",
+        "score": 0.997,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.85,
+          "experimental": 0,
+          "database": 0.4,
+          "textmining": 0.97
+        }
+      },
+      {
+        "source": "CXCL8",
+        "target": "RELA",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.993,
+          "database": 0.9,
+          "textmining": 0.737
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "JUN",
+        "score": 0.637,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.27,
+          "database": 0,
+          "textmining": 0.524
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "SRC",
+        "score": 0.778,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.686,
+          "database": 0,
+          "textmining": 0.323
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "IL6",
+        "score": 0.803,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.048,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.802
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "RELA",
+        "score": 0.821,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.719,
+          "database": 0,
+          "textmining": 0.392
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "TNF",
+        "score": 0.848,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.848
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "PTGS2",
+        "score": 0.869,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.125,
+          "database": 0,
+          "textmining": 0.857
+        }
+      },
+      {
+        "source": "NOS2",
+        "target": "AKT1",
+        "score": 0.953,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.555
+        }
+      },
+      {
+        "source": "PTGES",
+        "target": "TNF",
+        "score": 0.536,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.536
+        }
+      },
+      {
+        "source": "PTGES",
+        "target": "IL6",
+        "score": 0.589,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.128,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.549
+        }
+      },
+      {
+        "source": "PTGES",
+        "target": "PLA2G4A",
+        "score": 0.64,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.08,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.625
+        }
+      },
+      {
+        "source": "PTGES",
+        "target": "PTGS1",
+        "score": 0.97,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.714
+        }
+      },
+      {
+        "source": "PTGES",
+        "target": "PTGS2",
+        "score": 0.982,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.128,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.814
+        }
+      },
+      {
+        "source": "COL18A1",
+        "target": "TNF",
+        "score": 0.427,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.427
+        }
+      },
+      {
+        "source": "COL18A1",
+        "target": "IL6",
+        "score": 0.428,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.428
+        }
+      },
+      {
+        "source": "COL18A1",
+        "target": "AKT1",
+        "score": 0.455,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.076,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.435
+        }
+      },
+      {
+        "source": "PTGS1",
+        "target": "AKT1",
+        "score": 0.428,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.407
+        }
+      },
+      {
+        "source": "PTGS1",
+        "target": "TNF",
+        "score": 0.549,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.095,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.523
+        }
+      },
+      {
+        "source": "PTGS1",
+        "target": "IL6",
+        "score": 0.583,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.083,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.564
+        }
+      },
+      {
+        "source": "PTGS1",
+        "target": "PLA2G4A",
+        "score": 0.909,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.345,
+          "coexpression": 0.139,
+          "experimental": 0,
+          "database": 0.65,
+          "textmining": 0.596
+        }
+      },
+      {
+        "source": "PTGS1",
+        "target": "PTGS2",
+        "score": 0.962,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.057,
+          "coexpression": 0.244,
+          "experimental": 0.457,
+          "database": 0.9,
+          "textmining": 0.183
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "AKT1",
+        "score": 0.422,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.048,
+          "experimental": 0.044,
+          "database": 0,
+          "textmining": 0.416
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "IL6",
+        "score": 0.446,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.426
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "TNF",
+        "score": 0.458,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.458
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "RELA",
+        "score": 0.464,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.389,
+          "database": 0,
+          "textmining": 0.16
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "JUN",
+        "score": 0.611,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.456,
+          "database": 0,
+          "textmining": 0.316
+        }
+      },
+      {
+        "source": "PLA2G4A",
+        "target": "PTGS2",
+        "score": 0.947,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.363,
+          "coexpression": 0.22,
+          "experimental": 0,
+          "database": 0.65,
+          "textmining": 0.732
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "SRC",
+        "score": 0.665,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.254,
+          "database": 0,
+          "textmining": 0.57
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "AKT1",
+        "score": 0.764,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.756
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "JUN",
+        "score": 0.909,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.146,
+          "experimental": 0.615,
+          "database": 0,
+          "textmining": 0.748
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "RELA",
+        "score": 0.912,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.069,
+          "experimental": 0.791,
+          "database": 0,
+          "textmining": 0.586
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "TNF",
+        "score": 0.919,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.144,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.91
+        }
+      },
+      {
+        "source": "PTGS2",
+        "target": "IL6",
+        "score": 0.959,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.465,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.928
+        }
+      },
+      {
+        "source": "JUN",
+        "target": "SRC",
+        "score": 0.972,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.074,
+          "experimental": 0.067,
+          "database": 0.9,
+          "textmining": 0.718
+        }
+      },
+      {
+        "source": "JUN",
+        "target": "RELA",
+        "score": 0.979,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.075,
+          "experimental": 0.86,
+          "database": 0.5,
+          "textmining": 0.72
+        }
+      },
+      {
+        "source": "JUN",
+        "target": "AKT1",
+        "score": 0.989,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.064,
+          "experimental": 0,
+          "database": 0.9,
+          "textmining": 0.896
+        }
+      },
+      {
+        "source": "JUN",
+        "target": "IL6",
+        "score": 0.993,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.129,
+          "experimental": 0.685,
+          "database": 0.9,
+          "textmining": 0.799
+        }
+      },
+      {
+        "source": "JUN",
+        "target": "TNF",
+        "score": 0.995,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.133,
+          "experimental": 0.639,
+          "database": 0.9,
+          "textmining": 0.868
+        }
+      },
+      {
+        "source": "SRC",
+        "target": "RELA",
+        "score": 0.461,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.077,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.441
+        }
+      },
+      {
+        "source": "SRC",
+        "target": "IL6",
+        "score": 0.715,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.715
+        }
+      },
+      {
+        "source": "SRC",
+        "target": "TNF",
+        "score": 0.766,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.766
+        }
+      },
+      {
+        "source": "SRC",
+        "target": "AKT1",
+        "score": 0.99,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0.171,
+          "coexpression": 0.1,
+          "experimental": 0.906,
+          "database": 0.5,
+          "textmining": 0.78
+        }
+      },
+      {
+        "source": "RELA",
+        "target": "AKT1",
+        "score": 0.975,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.148,
+          "experimental": 0.263,
+          "database": 0.9,
+          "textmining": 0.649
+        }
+      },
+      {
+        "source": "RELA",
+        "target": "IL6",
+        "score": 0.995,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.116,
+          "experimental": 0.805,
+          "database": 0.9,
+          "textmining": 0.757
+        }
+      },
+      {
+        "source": "RELA",
+        "target": "TNF",
+        "score": 0.999,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.12,
+          "experimental": 0.989,
+          "database": 0.9,
+          "textmining": 0.869
+        }
+      },
+      {
+        "source": "IL6",
+        "target": "AKT1",
+        "score": 0.88,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0,
+          "database": 0,
+          "textmining": 0.88
+        }
+      },
+      {
+        "source": "IL6",
+        "target": "TNF",
+        "score": 0.995,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0.241,
+          "experimental": 0.517,
+          "database": 0.4,
+          "textmining": 0.983
+        }
+      },
+      {
+        "source": "TNF",
+        "target": "AKT1",
+        "score": 0.95,
+        "evidence": {
+          "neighborhood": 0,
+          "fusion": 0,
+          "cooccurrence": 0,
+          "coexpression": 0,
+          "experimental": 0.478,
+          "database": 0,
+          "textmining": 0.909
+        }
+      }
+    ]
+  },
+  "reactome": {
+    "token": "MjAyNjExMjcwNDAwMzdfMTY4NDI%3D",
+    "pathwaysFound": 615,
+    "notFound": 0,
+    "pathways": [
+      {
+        "stId": "R-HSA-2559582",
+        "name": "Senescence-Associated Secretory Phenotype (SASP)",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 12,
+        "found": 12,
+        "total": 90,
+        "hitGenes": [
+          "JUN",
+          "MAPK3",
+          "MAPK1",
+          "STAT3",
+          "FOS",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "IL1B",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-2559582"
+      },
+      {
+        "stId": "R-HSA-6783783",
+        "name": "Interleukin-10 signaling",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 14,
+        "found": 14,
+        "total": 86,
+        "hitGenes": [
+          "CXCL8",
+          "CCL2",
+          "IL1B",
+          "STAT3",
+          "PTGS2",
+          "TNF",
+          "IL6"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-6783783"
+      },
+      {
+        "stId": "R-HSA-6785807",
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 22,
+        "found": 22,
+        "total": 211,
+        "hitGenes": [
+          "NOS2",
+          "CCL2",
+          "STAT3",
+          "AKT1",
+          "FOS",
+          "IL1B",
+          "IL6",
+          "CXCL8",
+          "PTGS2",
+          "TNF",
+          "VEGFA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-6785807"
+      },
+      {
+        "stId": "R-HSA-449147",
+        "name": "Signaling by Interleukins",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 30,
+        "found": 30,
+        "total": 646,
+        "hitGenes": [
+          "NOS2",
+          "JUN",
+          "MAPK1",
+          "AKT1",
+          "MAPK3",
+          "FOS",
+          "CCL2",
+          "IL1B",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "MAPK14",
+          "TNF",
+          "STAT3",
+          "VEGFA",
+          "PIK3CA",
+          "RELA",
+          "PTGS2"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-449147"
+      },
+      {
+        "stId": "R-HSA-1280215",
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 32,
+        "found": 32,
+        "total": 1197,
+        "hitGenes": [
+          "NOS2",
+          "JUN",
+          "MAPK1",
+          "AKT1",
+          "MAPK3",
+          "FOS",
+          "CCL2",
+          "IL1B",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "SRC",
+          "MAPK14",
+          "TNF",
+          "STAT3",
+          "VEGFA",
+          "PIK3CA",
+          "RELA",
+          "PTGS2"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-1280215"
+      },
+      {
+        "stId": "R-HSA-168256",
+        "name": "Immune System",
+        "pValue": 1.1102230246251565e-16,
+        "adjustedPValue": 1.3100631690576847e-14,
+        "hitCount": 36,
+        "found": 36,
+        "total": 3040,
+        "hitGenes": [
+          "NOS2",
+          "JUN",
+          "MAPK1",
+          "AKT1",
+          "MAPK3",
+          "FOS",
+          "CCL2",
+          "IL1B",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "SRC",
+          "MAPK14",
+          "TNF",
+          "STAT3",
+          "VEGFA",
+          "PIK3CA",
+          "RELA",
+          "PTGS2"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-168256"
+      },
+      {
+        "stId": "R-HSA-2559583",
+        "name": "Cellular Senescence",
+        "pValue": 2.531308496145357e-14,
+        "adjustedPValue": 2.5566215811068105e-12,
+        "hitCount": 13,
+        "found": 13,
+        "total": 200,
+        "hitGenes": [
+          "JUN",
+          "MAPK3",
+          "MAPK1",
+          "STAT3",
+          "FOS",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "IL1B",
+          "MAPK14",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-2559583"
+      },
+      {
+        "stId": "R-HSA-5660668",
+        "name": "CLEC7A/inflammasome pathway",
+        "pValue": 5.374545253289398e-11,
+        "adjustedPValue": 4.72959982289467e-9,
+        "hitCount": 5,
+        "found": 5,
+        "total": 8,
+        "hitGenes": [
+          "IL1B",
+          "NFKB1",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-5660668"
+      },
+      {
+        "stId": "R-HSA-9006934",
+        "name": "Signaling by Receptor Tyrosine Kinases",
+        "pValue": 3.1523350596529554e-10,
+        "adjustedPValue": 1.3831739087422079e-8,
+        "hitCount": 15,
+        "found": 15,
+        "total": 633,
+        "hitGenes": [
+          "MAPK3",
+          "MAPK1",
+          "JUN",
+          "STAT3",
+          "AKT1",
+          "FOS",
+          "PIK3CA",
+          "SRC",
+          "EGFR",
+          "MAPK14",
+          "VEGFA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-9006934"
+      },
+      {
+        "stId": "R-HSA-450341",
+        "name": "Activation of the AP-1 family of transcription factors",
+        "pValue": 4.044687917925671e-10,
+        "adjustedPValue": 1.3831739087422079e-8,
+        "hitCount": 5,
+        "found": 5,
+        "total": 12,
+        "hitGenes": [
+          "JUN",
+          "MAPK3",
+          "MAPK1",
+          "MAPK14",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-450341"
+      },
+      {
+        "stId": "R-HSA-8953897",
+        "name": "Cellular responses to stimuli",
+        "pValue": 4.0553049807101615e-10,
+        "adjustedPValue": 1.3831739087422079e-8,
+        "hitCount": 19,
+        "found": 19,
+        "total": 1166,
+        "hitGenes": [
+          "JUN",
+          "CCL2",
+          "MAPK3",
+          "MAPK1",
+          "STAT3",
+          "AKT1",
+          "FOS",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "PIK3CA",
+          "IL1B",
+          "MAPK14",
+          "VEGFA",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-8953897"
+      },
+      {
+        "stId": "R-HSA-9634638",
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": 4.1914360870975997e-10,
+        "adjustedPValue": 1.3831739087422079e-8,
+        "hitCount": 6,
+        "found": 6,
+        "total": 29,
+        "hitGenes": [
+          "MAPK3",
+          "MAPK1",
+          "AKT1",
+          "EGFR",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-9634638"
+      },
+      {
+        "stId": "R-HSA-2262752",
+        "name": "Cellular responses to stress",
+        "pValue": 5.211812093008916e-10,
+        "adjustedPValue": 1.6677798697628532e-8,
+        "hitCount": 18,
+        "found": 18,
+        "total": 1039,
+        "hitGenes": [
+          "JUN",
+          "CCL2",
+          "MAPK3",
+          "MAPK1",
+          "STAT3",
+          "AKT1",
+          "FOS",
+          "IL6",
+          "NFKB1",
+          "CXCL8",
+          "IL1B",
+          "MAPK14",
+          "VEGFA",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-2262752"
+      },
+      {
+        "stId": "R-HSA-9009391",
+        "name": "Extra-nuclear estrogen signaling",
+        "pValue": 1.646120795228967e-9,
+        "adjustedPValue": 4.8310018985198155e-8,
+        "hitCount": 8,
+        "found": 8,
+        "total": 111,
+        "hitGenes": [
+          "PIK3CA",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "AKT1",
+          "EGFR",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-9009391"
+      },
+      {
+        "stId": "R-HSA-166520",
+        "name": "Signaling by NTRKs",
+        "pValue": 1.6985365336452674e-9,
+        "adjustedPValue": 4.8310018985198155e-8,
+        "hitCount": 9,
+        "found": 9,
+        "total": 166,
+        "hitGenes": [
+          "PIK3CA",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "JUN",
+          "STAT3",
+          "MAPK14",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-166520"
+      },
+      {
+        "stId": "R-HSA-9824443",
+        "name": "Parasitic Infection Pathways",
+        "pValue": 1.7892599624147465e-9,
+        "adjustedPValue": 4.8310018985198155e-8,
+        "hitCount": 11,
+        "found": 11,
+        "total": 310,
+        "hitGenes": [
+          "JUN",
+          "MAPK3",
+          "MAPK1",
+          "IL1B",
+          "IL6",
+          "NFKB1",
+          "SRC",
+          "MAPK14",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-9824443"
+      },
+      {
+        "stId": "R-HSA-9658195",
+        "name": "Leishmania infection",
+        "pValue": 1.7892599624147465e-9,
+        "adjustedPValue": 4.8310018985198155e-8,
+        "hitCount": 11,
+        "found": 11,
+        "total": 310,
+        "hitGenes": [
+          "JUN",
+          "MAPK3",
+          "MAPK1",
+          "IL1B",
+          "IL6",
+          "NFKB1",
+          "SRC",
+          "MAPK14",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-9658195"
+      },
+      {
+        "stId": "R-HSA-8939211",
+        "name": "ESR-mediated signaling",
+        "pValue": 4.350869997615803e-9,
+        "adjustedPValue": 1.1312261993801087e-7,
+        "hitCount": 10,
+        "found": 10,
+        "total": 256,
+        "hitGenes": [
+          "PIK3CA",
+          "JUN",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "AKT1",
+          "EGFR",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-8939211"
+      },
+      {
+        "stId": "R-HSA-388841",
+        "name": "Regulation of T cell activation by CD28 family",
+        "pValue": 8.833987652501207e-9,
+        "adjustedPValue": 2.2084969131253018e-7,
+        "hitCount": 10,
+        "found": 10,
+        "total": 276,
+        "hitGenes": [
+          "PIK3CA",
+          "JUN",
+          "SRC",
+          "STAT3",
+          "AKT1",
+          "FOS",
+          "NFKB1",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-388841"
+      },
+      {
+        "stId": "R-HSA-194138",
+        "name": "Signaling by VEGF",
+        "pValue": 9.876555240317941e-9,
+        "adjustedPValue": 2.370373257676306e-7,
+        "hitCount": 8,
+        "found": 8,
+        "total": 140,
+        "hitGenes": [
+          "PIK3CA",
+          "SRC",
+          "AKT1",
+          "MAPK14",
+          "VEGFA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-194138"
+      },
+      {
+        "stId": "R-HSA-187037",
+        "name": "Signaling by NTRK1 (TRKA)",
+        "pValue": 1.162361129569689e-8,
+        "adjustedPValue": 2.6734305980102846e-7,
+        "hitCount": 8,
+        "found": 8,
+        "total": 143,
+        "hitGenes": [
+          "PIK3CA",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "JUN",
+          "STAT3",
+          "MAPK14",
+          "FOS"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-187037"
+      },
+      {
+        "stId": "R-HSA-199418",
+        "name": "Negative regulation of the PI3K/AKT network",
+        "pValue": 1.2931365422907959e-8,
+        "adjustedPValue": 2.844900393039751e-7,
+        "hitCount": 8,
+        "found": 8,
+        "total": 145,
+        "hitGenes": [
+          "PIK3CA",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "AKT1",
+          "EGFR"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-199418"
+      },
+      {
+        "stId": "R-HSA-76002",
+        "name": "Platelet activation, signaling and aggregation",
+        "pValue": 1.4982907692306924e-8,
+        "adjustedPValue": 3.296239692307523e-7,
+        "hitCount": 10,
+        "found": 10,
+        "total": 292,
+        "hitGenes": [
+          "PLA2G4A",
+          "PIK3CA",
+          "SRC",
+          "MAPK3",
+          "MAPK1",
+          "AKT1",
+          "MAPK14",
+          "VEGFA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-76002"
+      },
+      {
+        "stId": "R-HSA-1266738",
+        "name": "Developmental Biology",
+        "pValue": 3.2921524839579774e-8,
+        "adjustedPValue": 6.913520216311753e-7,
+        "hitCount": 22,
+        "found": 22,
+        "total": 2080,
+        "hitGenes": [
+          "JUN",
+          "MAPK1",
+          "MAPK3",
+          "FOS",
+          "CCL2",
+          "IL1B",
+          "IL6",
+          "AKT1",
+          "NFKB1",
+          "CXCL8",
+          "SRC",
+          "EGFR",
+          "MAPK14",
+          "TNF",
+          "STAT3",
+          "VEGFA",
+          "PIK3CA",
+          "RELA"
+        ],
+        "sourceUrl": "https://reactome.org/content/detail/R-HSA-1266738"
+      }
+    ]
+  },
+  "literature": [
+    {
+      "gene": "PTGS2",
+      "hitCount": 78707,
+      "query": "\"PTGS2\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:42.999Z"
+    },
+    {
+      "gene": "PTGS1",
+      "hitCount": 21339,
+      "query": "\"PTGS1\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:05:00.029Z"
+    },
+    {
+      "gene": "PLA2G4A",
+      "hitCount": 1911,
+      "query": "\"PLA2G4A\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:05:47.052Z"
+    },
+    {
+      "gene": "PTGES",
+      "hitCount": 2161,
+      "query": "\"PTGES\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:06:10.171Z"
+    },
+    {
+      "gene": "HPGD",
+      "hitCount": 1407,
+      "query": "\"HPGD\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:06:20.792Z"
+    },
+    {
+      "gene": "TNF",
+      "hitCount": 494454,
+      "query": "\"TNF\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:06:41.181Z"
+    },
+    {
+      "gene": "IL6",
+      "hitCount": 385588,
+      "query": "\"IL6\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:11.288Z"
+    },
+    {
+      "gene": "IL1B",
+      "hitCount": 45943,
+      "query": "\"IL1B\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:15.599Z"
+    },
+    {
+      "gene": "CXCL8",
+      "hitCount": 26849,
+      "query": "\"CXCL8\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:08:05.375Z"
+    },
+    {
+      "gene": "CCL2",
+      "hitCount": 69197,
+      "query": "\"CCL2\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:16.002Z"
+    },
+    {
+      "gene": "NFKB1",
+      "hitCount": 13361,
+      "query": "\"NFKB1\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:16.394Z"
+    },
+    {
+      "gene": "RELA",
+      "hitCount": 70975,
+      "query": "\"RELA\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:16.712Z"
+    },
+    {
+      "gene": "STAT3",
+      "hitCount": 157995,
+      "query": "\"STAT3\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:17.263Z"
+    },
+    {
+      "gene": "JUN",
+      "hitCount": 387050,
+      "query": "\"JUN\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:18.418Z"
+    },
+    {
+      "gene": "FOS",
+      "hitCount": 82973,
+      "query": "\"FOS\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:19.507Z"
+    },
+    {
+      "gene": "MAPK1",
+      "hitCount": 15333,
+      "query": "\"MAPK1\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:20.814Z"
+    },
+    {
+      "gene": "MAPK3",
+      "hitCount": 8515,
+      "query": "\"MAPK3\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:22.506Z"
+    },
+    {
+      "gene": "MAPK14",
+      "hitCount": 7261,
+      "query": "\"MAPK14\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:23.022Z"
+    },
+    {
+      "gene": "AKT1",
+      "hitCount": 53157,
+      "query": "\"AKT1\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:24.642Z"
+    },
+    {
+      "gene": "PIK3CA",
+      "hitCount": 36462,
+      "query": "\"PIK3CA\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:30.234Z"
+    },
+    {
+      "gene": "SRC",
+      "hitCount": 133588,
+      "query": "\"SRC\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:37.950Z"
+    },
+    {
+      "gene": "EGFR",
+      "hitCount": 258599,
+      "query": "\"EGFR\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:51.431Z"
+    },
+    {
+      "gene": "NOS2",
+      "hitCount": 85036,
+      "query": "\"NOS2\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:07:58.275Z"
+    },
+    {
+      "gene": "VEGFA",
+      "hitCount": 39563,
+      "query": "\"VEGFA\" AND (docking OR inhibitor OR \"drug target\" OR structure)",
+      "retrievedAt": "2026-11-27T04:08:13.148Z"
+    }
+  ],
+  "structure": {
+    "pdbId": "5KIR",
+    "title": "The Structure of Vioxx Bound to Human COX-2",
+    "method": "X-RAY DIFFRACTION",
+    "resolution": 2.697,
+    "organism": "Homo sapiens",
+    "releaseDate": "2016-09-28T00:00:00.000+00:00",
+    "sourceUrl": "https://www.rcsb.org/structure/5KIR",
+    "entities": [
+      {
+        "entityId": "1",
+        "description": "Prostaglandin G/H synthase 2",
+        "chainIds": [
+          "A",
+          "B"
+        ],
+        "organism": "Homo sapiens"
+      }
+    ],
+    "ligands": [
+      {
+        "entityId": "3",
+        "code": "RCX",
+        "name": "Rofecoxib",
+        "chainIds": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "entityId": "4",
+        "code": "COH",
+        "name": "PROTOPORPHYRIN IX CONTAINING CO",
+        "chainIds": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "entityId": "5",
+        "code": "NAG",
+        "name": "2-acetamido-2-deoxy-beta-D-glucopyranose",
+        "chainIds": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "entityId": "6",
+        "code": "NH4",
+        "name": "AMMONIUM ION",
+        "chainIds": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "entityId": "7",
+        "code": "GOL",
+        "name": "GLYCEROL",
+        "chainIds": [
+          "A"
+        ]
+      },
+      {
+        "entityId": "8",
+        "code": "PO4",
+        "name": "PHOSPHATE ION",
+        "chainIds": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "selectedEntityId": "1",
+    "selectedChain": "A",
+    "controlLigand": "RCX",
+    "controlLigandName": "Rofecoxib"
+  },
+  "compounds": [
+    {
+      "name": "curcumin",
+      "role": "exploratory",
+      "source": "Curcuma longa",
+      "cid": "969516",
+      "title": "Curcumin",
+      "formula": "C21H20O6",
+      "molecularWeight": 368.4,
+      "inchikey": "VFLDPWHFBUODDF-FCXRPNKRSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/969516"
+    },
+    {
+      "name": "demethoxycurcumin",
+      "role": "exploratory",
+      "source": "Curcuma longa",
+      "cid": "5469424",
+      "title": "Demethoxycurcumin",
+      "formula": "C20H18O5",
+      "molecularWeight": 338.4,
+      "inchikey": "HJTVQHVGMGKONQ-LUZURFALSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5469424"
+    },
+    {
+      "name": "bisdemethoxycurcumin",
+      "role": "exploratory",
+      "source": "Curcuma longa",
+      "cid": "5315472",
+      "title": "Bisdemethoxycurcumin",
+      "formula": "C19H16O4",
+      "molecularWeight": 308.3,
+      "inchikey": "PREBVFJICNPEKM-YDWXAUTNSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5315472"
+    },
+    {
+      "name": "xanthorrhizol",
+      "role": "exploratory",
+      "source": "Curcuma xanthorrhiza",
+      "cid": "93135",
+      "title": "Xanthorrhizol",
+      "formula": "C15H22O",
+      "molecularWeight": 218.33,
+      "inchikey": "FKWGCEDRLNNZOZ-GFCCVEGCSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/93135"
+    },
+    {
+      "name": "celecoxib",
+      "role": "reference",
+      "source": "Selective COX-2 inhibitor",
+      "cid": "2662",
+      "title": "Celecoxib",
+      "formula": "C17H14F3N3O2S",
+      "molecularWeight": 381.4,
+      "inchikey": "RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/2662"
+    },
+    {
+      "name": "rofecoxib",
+      "role": "control",
+      "source": "Co-crystal ligand in 5KIR",
+      "cid": "5090",
+      "title": "Rofecoxib",
+      "formula": "C17H14O4S",
+      "molecularWeight": 314.4,
+      "inchikey": "RZJQGNCSTQAWON-UHFFFAOYSA-N",
+      "sourceUrl": "https://pubchem.ncbi.nlm.nih.gov/compound/5090"
+    }
+  ],
+  "docking": {
+    "receptor": "5KIR chain A",
+    "box": {
+      "center": {
+        "x": 23.287,
+        "y": 0.439,
+        "z": 34.435
+      },
+      "size": {
+        "x": 22.798,
+        "y": 24.188,
+        "z": 23.896
+      },
+      "source": {
+        "type": "co_crystal_ligand",
+        "residue": "RCX",
+        "chain": "A",
+        "atom_count": 22
+      }
+    },
+    "parameters": {
+      "exhaustiveness": 4,
+      "num_modes": 9,
+      "energy_range": 4,
+      "seed": 42,
+      "cpu": 4
+    },
+    "engine": "AutoDock Vina",
+    "engineVersion": "1.2.7",
+    "control": {
+      "compound": "rofecoxib",
+      "modes": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -10.18,
+          "rmsd_lower_bound": 0,
+          "rmsd_upper_bound": 0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -6.556,
+          "rmsd_lower_bound": 2.798,
+          "rmsd_upper_bound": 5.997
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -6.284,
+          "rmsd_lower_bound": 9.688,
+          "rmsd_upper_bound": 12.16
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -6.201,
+          "rmsd_lower_bound": 1.36,
+          "rmsd_upper_bound": 3.478
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -5.941,
+          "rmsd_lower_bound": 4.134,
+          "rmsd_upper_bound": 6
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -5.5,
+          "rmsd_lower_bound": 3.881,
+          "rmsd_upper_bound": 6.176
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -5.298,
+          "rmsd_lower_bound": 7.352,
+          "rmsd_upper_bound": 10.22
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -4.491,
+          "rmsd_lower_bound": 7.864,
+          "rmsd_upper_bound": 10.56
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": 45.88,
+          "rmsd_lower_bound": 8.691,
+          "rmsd_upper_bound": 11.18
+        }
+      ],
+      "interactions": [
+        {
+          "residue": "GLN192",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 2.98,
+          "ligandAtom": "O3",
+          "proteinAtom": "OE1"
+        },
+        {
+          "residue": "ARG513",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.14,
+          "ligandAtom": "C1",
+          "proteinAtom": "CD"
+        },
+        {
+          "residue": "PHE518",
+          "chain": "A",
+          "type": "hydrogen_bond",
+          "distanceAngstrom": 3.17,
+          "ligandAtom": "O4",
+          "proteinAtom": "N"
+        },
+        {
+          "residue": "SER353",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.32,
+          "ligandAtom": "O3",
+          "proteinAtom": "O"
+        },
+        {
+          "residue": "LEU352",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.33,
+          "ligandAtom": "O3",
+          "proteinAtom": "O"
+        },
+        {
+          "residue": "VAL523",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.38,
+          "ligandAtom": "C21",
+          "proteinAtom": "CG1"
+        },
+        {
+          "residue": "VAL349",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.38,
+          "ligandAtom": "C17",
+          "proteinAtom": "CG1"
+        },
+        {
+          "residue": "ALA527",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.45,
+          "ligandAtom": "C17",
+          "proteinAtom": "CB"
+        },
+        {
+          "residue": "SER353",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.47,
+          "ligandAtom": "C21",
+          "proteinAtom": "CA"
+        },
+        {
+          "residue": "LEU352",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.51,
+          "ligandAtom": "C15",
+          "proteinAtom": "CD1"
+        },
+        {
+          "residue": "PHE518",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.65,
+          "ligandAtom": "C6",
+          "proteinAtom": "CD2"
+        },
+        {
+          "residue": "GLY526",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.69,
+          "ligandAtom": "C13",
+          "proteinAtom": "CA"
+        },
+        {
+          "residue": "HIS90",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.74,
+          "ligandAtom": "C1",
+          "proteinAtom": "CE1"
+        },
+        {
+          "residue": "ILE517",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.75,
+          "ligandAtom": "O4",
+          "proteinAtom": "N"
+        },
+        {
+          "residue": "TRP387",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.82,
+          "ligandAtom": "C14",
+          "proteinAtom": "CZ2"
+        },
+        {
+          "residue": "TYR355",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.83,
+          "ligandAtom": "C20",
+          "proteinAtom": "CE2"
+        }
+      ],
+      "redockingRmsd": 0.825,
+      "rmsdMethod": "RDKit GetBestRMS, symmetry-corrected, hydrogens removed"
+    },
+    "curcumin": {
+      "compound": "curcumin",
+      "modes": [
+        {
+          "mode": 1,
+          "affinity_kcal_mol": -8.074,
+          "rmsd_lower_bound": 0,
+          "rmsd_upper_bound": 0
+        },
+        {
+          "mode": 2,
+          "affinity_kcal_mol": -8.06,
+          "rmsd_lower_bound": 0.07559,
+          "rmsd_upper_bound": 6.463
+        },
+        {
+          "mode": 3,
+          "affinity_kcal_mol": -7.606,
+          "rmsd_lower_bound": 4.671,
+          "rmsd_upper_bound": 9.107
+        },
+        {
+          "mode": 4,
+          "affinity_kcal_mol": -7.604,
+          "rmsd_lower_bound": 4.171,
+          "rmsd_upper_bound": 7.2
+        },
+        {
+          "mode": 5,
+          "affinity_kcal_mol": -7.58,
+          "rmsd_lower_bound": 4.275,
+          "rmsd_upper_bound": 9.794
+        },
+        {
+          "mode": 6,
+          "affinity_kcal_mol": -7.569,
+          "rmsd_lower_bound": 4.296,
+          "rmsd_upper_bound": 9.011
+        },
+        {
+          "mode": 7,
+          "affinity_kcal_mol": -7.558,
+          "rmsd_lower_bound": 3.955,
+          "rmsd_upper_bound": 7.334
+        },
+        {
+          "mode": 8,
+          "affinity_kcal_mol": -7.368,
+          "rmsd_lower_bound": 4.56,
+          "rmsd_upper_bound": 9.008
+        },
+        {
+          "mode": 9,
+          "affinity_kcal_mol": -7.224,
+          "rmsd_lower_bound": 4.687,
+          "rmsd_upper_bound": 9.127
+        }
+      ],
+      "interactions": [
+        {
+          "residue": "SER353",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 2.77,
+          "ligandAtom": "O27",
+          "proteinAtom": "O"
+        },
+        {
+          "residue": "SER530",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 2.82,
+          "ligandAtom": "O12",
+          "proteinAtom": "OG"
+        },
+        {
+          "residue": "ARG120",
+          "chain": "A",
+          "type": "hydrogen_bond",
+          "distanceAngstrom": 2.93,
+          "ligandAtom": "O19",
+          "proteinAtom": "NH1"
+        },
+        {
+          "residue": "PHE518",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.03,
+          "ligandAtom": "C4",
+          "proteinAtom": "CD2"
+        },
+        {
+          "residue": "VAL349",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.13,
+          "ligandAtom": "C23",
+          "proteinAtom": "CG1"
+        },
+        {
+          "residue": "HIS90",
+          "chain": "A",
+          "type": "hydrogen_bond",
+          "distanceAngstrom": 3.14,
+          "ligandAtom": "O27",
+          "proteinAtom": "ND1"
+        },
+        {
+          "residue": "LEU352",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.2,
+          "ligandAtom": "C10",
+          "proteinAtom": "CD1"
+        },
+        {
+          "residue": "TYR355",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.23,
+          "ligandAtom": "O19",
+          "proteinAtom": "OH"
+        },
+        {
+          "residue": "SER353",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.24,
+          "ligandAtom": "C25",
+          "proteinAtom": "CA"
+        },
+        {
+          "residue": "GLN192",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.32,
+          "ligandAtom": "O2",
+          "proteinAtom": "OE1"
+        },
+        {
+          "residue": "ALA527",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.32,
+          "ligandAtom": "C16",
+          "proteinAtom": "CB"
+        },
+        {
+          "residue": "ALA516",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.34,
+          "ligandAtom": "C1",
+          "proteinAtom": "CB"
+        },
+        {
+          "residue": "LEU359",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.35,
+          "ligandAtom": "C22",
+          "proteinAtom": "CD1"
+        },
+        {
+          "residue": "MET522",
+          "chain": "A",
+          "type": "polar_contact",
+          "distanceAngstrom": 3.37,
+          "ligandAtom": "O9",
+          "proteinAtom": "O"
+        },
+        {
+          "residue": "LEU531",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.46,
+          "ligandAtom": "C22",
+          "proteinAtom": "CD2"
+        },
+        {
+          "residue": "VAL523",
+          "chain": "A",
+          "type": "hydrophobic",
+          "distanceAngstrom": 3.51,
+          "ligandAtom": "C4",
+          "proteinAtom": "CG2"
+        }
+      ]
+    }
+  }
+}

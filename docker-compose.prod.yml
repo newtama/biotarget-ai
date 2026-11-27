@@ -1,0 +1,77 @@
+# BioTarget AI production stack for a single VPS.
+#
+#   cp .env.example .env         # set POSTGRES_PASSWORD, BETTER_AUTH_SECRET,
+#                                # NEXT_PUBLIC_APP_URL and APP_DOMAIN
+#   docker compose -f docker-compose.prod.yml up -d --build
+#
+# The web and worker containers share the artifacts volume. Postgres is private
+# to the compose network; only Caddy is exposed to the host.
+
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: biotarget
+      POSTGRES_USER: biotarget
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-before-deploying}
+    volumes:
+      - biotarget_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U biotarget -d biotarget"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_URL: postgresql://biotarget:${POSTGRES_PASSWORD:-change-me-before-deploying}@db:5432/biotarget
+      NODE_ENV: production
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - biotarget_artifacts:/app/.data
+    expose:
+      - "3000"
+
+  worker:
+    build:
+      context: .
+      dockerfile: workers/docking/Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_URL: postgresql://biotarget:${POSTGRES_PASSWORD:-change-me-before-deploying}@db:5432/biotarget
+      NODE_ENV: production
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - biotarget_artifacts:/app/.data
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      APP_DOMAIN: ${APP_DOMAIN:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - biotarget_caddy_data:/data
+      - biotarget_caddy_config:/config
+    depends_on:
+      - web
+
+volumes:
+  biotarget_pgdata:
+  biotarget_artifacts:
+  biotarget_caddy_data:
+  biotarget_caddy_config:

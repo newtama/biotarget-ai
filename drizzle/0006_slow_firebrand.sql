@@ -1,0 +1,1 @@
+ALTER TABLE "docking_jobs" ADD COLUMN "queue_job_id" uuid;
