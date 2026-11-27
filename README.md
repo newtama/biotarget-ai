@@ -42,7 +42,7 @@ team collaboration, AlphaFold models, ADMET, molecular dynamics, literature cura
 - AI SDK + OpenRouter (optional)
 - Python 3.12 · Meeko 0.8 · RDKit · AutoDock Vina 1.2.7
 - 3Dmol.js · Recharts · d3-force
-- Vitest (unit) · Playwright-ready
+- Vitest (unit) · Playwright (E2E + responsive) · Lighthouse
 
 ---
 
@@ -179,6 +179,8 @@ The demo proves the whole workflow without calling providers at view time.
 | `pnpm build` | Migrate + production build |
 | `pnpm check` | Lint + typecheck |
 | `pnpm test` | Vitest |
+| `pnpm e2e` | Playwright setup, responsive and full workflow smoke |
+| `pnpm perf` | Lighthouse performance/accessibility/SEO audit |
 | `pnpm seed` | Rebuild the demo project |
 | `pnpm db:generate` | Generate a migration after a schema edit |
 | `pnpm db:migrate` | Apply migrations |
@@ -230,10 +232,21 @@ See `/methods` for the full methods and limitations page.
 pnpm test        # scoring, tabular parsing, manifest, provider adapters
 pnpm check       # eslint + tsc
 pnpm build       # production build + migrations
+pnpm e2e         # requires pnpm start (or pnpm dev) and pnpm worker
+pnpm perf        # requires Google Chrome; writes .data/lighthouse/*.json
 ```
 
 Provider tests mock `fetch`, so CI does not hit public APIs. The demo fixture is deterministic and
 can be rebuilt with `scripts/build-demo-fixture.ts`.
+
+Playwright creates a dedicated E2E account, cleans previous `E2E smoke` projects, and stores its
+session state under `e2e/.auth/` (gitignored). The smoke test covers signup/login → import → mapping
+→ evidence → 5KIR selection → PubChem compounds → Vina docking → report/manifest. The responsive
+test checks `/`, `/demo`, dashboard, projects, project overview, data, settings and system at
+360, 768 and 1280 px for horizontal overflow, saving screenshots under `e2e/screenshots/`.
+
+The Lighthouse harness reads the Playwright cookie to audit an authenticated project page. Set
+`CHROME_PATH` if Chrome is not at the default Windows location.
 
 ---
 
@@ -244,6 +257,18 @@ The v1 slice was verified on 27 November 2026 with the real providers and the lo
 - `pnpm test` — 76 unit tests pass (scoring, tabular parsing, manifest, provider adapters, PDB geometry).
 - `pnpm check` — ESLint and `tsc --noEmit` pass.
 - `pnpm build` — production build succeeds with all routes.
+- `pnpm e2e` — 3 Playwright tests pass: setup, responsive 360/768/1280 with **no horizontal
+  overflow** on eight pages, and the full signup → import → evidence → structure → compounds →
+  docking → report flow with **no 4xx responses or console errors**.
+- `pnpm perf` — Lighthouse on the production build. Clean runs: home **96 desktop / 78–85 mobile**,
+  demo **71–83**, authenticated project **84–89**; LCP **0.8–1.5 s**, CLS **0–0.002**. Accessibility,
+  best practices and SEO are **100** on public pages. The authenticated project page reports SEO 63
+  because `robots.txt` intentionally disallows `/projects/`; that page is not meant to be indexed.
+  Absolute scores vary with machine load, so the report includes the full metric set rather than a
+  single headline number.
+- Performance changes that came out of the audit: native header menus instead of Radix dropdowns,
+  client-only account state on static marketing pages, local tooltip providers, lazy 3D and network
+  visualisation, deferred `d3-force`, and `content-visibility` for long off-screen sections.
 - End-to-end: sign up → create project → import a 24-gene panel → 24/24 mappings accepted →
   STRING 25 nodes / 211 edges → Reactome pathways with hit genes → ranking → select 5KIR chain A →
   3D structure renders → PubChem curcumin + rofecoxib → Vina job with 2 ligands × 9 poses →
